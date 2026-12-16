@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+    "unit: быстрые тесты без внешних зависимостей",
+    "integration: тесты, которым нужна поднятая через docker compose база",
+]
